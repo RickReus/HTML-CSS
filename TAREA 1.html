@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    RICARDO CONTRERAS
+    <title>Formulario Escolar</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f4f9; display: flex; justify-content: center; padding-top: 50px; }
+        .form-container { background-color: white; padding: 20px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); width: 300px; }
+        h2 { text-align: center; color: #333; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; color: #666; }
+        input[type="text"] { width: 100%; padding: 8px; box-sizing: border-box; border: 1px solid #ddd; border-radius: 4px; }
+        button { width: 100%; padding: 10px; background-color: #5c67f2; border: none; border-radius: 4px; color: white; font-size: 16px; cursor: pointer; }
+        button:hover { background-color: #4a54e1; }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <h2>Registro</h2>
+        <!-- Formulario con método GET -->
+        <form action="" method="get">
+            <div class="form-group">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+            <div class="form-group">
+                <label for="matricula">Matrícula:</label>
+                <input type="text" id="matricula" name="matricula" required>
+            </div>
+            <div class="form-group">
+                <label for="materia">Materia:</label>
+                <input type="text" id="materia" name="materia" required>
+            </div>
+            <button type="submit">Enviar Datos</button>
+        </form>
+    </div>
+</body>
+</html>

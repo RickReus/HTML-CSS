@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página web personal de [Tu Nombre] - Desarrollador y Diseñador">
+    <title>Mi Portafolio Personal</title>
+    <style>
+        /* --- ESTILOS CSS --- */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 800px;
+            margin: 20px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        /* Diseño Responsivo Básico */
+        @media (max-width: 600px) {
+            .container {
+                width: 90%;
+                padding: 15px;
+            }
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 2px solid #35424a;
+            padding-bottom: 20px;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #35424a;
+        }
+
+        h1 { margin-bottom: 5px; }
+        .subtitle { color: #777; font-size: 1.2em; margin-top: 0; }
+
+        section { margin: 20px 0; }
+        h2 { color: #35424a; }
+
+        .skills-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 10px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .skills-list li {
+            background: #35424a;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+            border-radius: 5px;
+        }
+
+        .social-links {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .social-links a {
+            text-decoration: none;
+            color: #fff;
+            background: #35424a;
+            padding: 10px 20px;
+            margin: 5px;
+            border-radius: 5px;
+            display: inline-block;
+        }
+
+        .social-links a:hover {
+            background: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Título Personal -->
+        <header>
+            <img src="C:\Users\ricki\Downloads\rick.jpg" alt="Foto de [Tu Nombre]" width="300">
+            <h1>Ricardo Contreras</h1>
+            <p class="subtitle">Desarrollador Web</p>
+        </header>
+
+        <!-- Descripción -->
+        <section id="about">
+            <h2>Sobre mí</h2>
+            <p>Soy un apasionado del fútbol, aficionado de los Tigres de la UANL. Aprendiendo programación actualmente... Me encanta resolver problemas complejos con código limpio y eficiente.</p>
+        </section>
+
+        <!-- Habilidades -->
+        <section id="skills">
+            <h2>Habilidades</h2>
+            <ul class="skills-list">
+                <li>HTML</li>
+                <li>Ventas</li>
+                <li>Atención al cliente</li>
+                <li>Responsable</li>
+            </ul>
+        </section>
+
+        <!-- Enlace a Redes -->
+        <section class="social-links">
+            <h2>Contacto</h2>
+            <a href="https://www.facebook.com/ricardo.contreras1103/" target="_blank">Facebook</a>
+            <a href="https://www.instagram.com/r.contreras1103?igsh=OTdqZ2ZvNTFudjNr" target="_blank">Instagram</a>
+            <a href="mailto:ricardo.contreras1103@gmail.com">Email</a>
+        </section>
+    </div>
+
+</body>
+</html>
